@@ -1,0 +1,8 @@
+{
+  "name": "TradeHub AI",
+  "description": "A modern e-commerce marketplace featuring AI-powered listing generation and a smart shopping assistant using Google Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
